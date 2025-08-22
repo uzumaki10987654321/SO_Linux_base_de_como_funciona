@@ -145,9 +145,14 @@ Agora você verá o Linux rodando no modo terminal.
 
 Aqui estão alguns comandos para explorar:
 
-ls                   ///   # Lista os arquivos da pasta atual
-pwd                  ///   # Mostra onde você está (caminho da pasta)
-cd /etc              ///   # Acessa a pasta /etc (configurações do sistema)
-cat /etc/os-release  ///   # Mostra a versão do sistema
-top                  ///   # Monitora o uso da CPU/memória
+ls                    ///   # Lista os arquivos da pasta atual
+pwd                   ///   # Mostra onde você está (caminho da pasta)
+cd /etc               ///   # Acessa a pasta /etc (configurações do sistema)
+cat /etc/os-release   ///   # Mostra a versão do sistema
+top                   ///   # Monitora o uso da CPU/memória
+
+Você pode até instalar coisas com:
+
+sudo apt update       ///   # Atualiza os repositórios
+sudo apt install htop ///   # Instala o htop (monitor do sistema)
 
