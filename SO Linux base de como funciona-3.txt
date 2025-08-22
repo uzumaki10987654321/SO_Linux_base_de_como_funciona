@@ -45,3 +45,38 @@ bash
 ls /home
 
 Esse comando lista os arquivos na pasta /home. O shell interpreta, o kernel executa.
+
+
+uma ótima maneira de aprender na prática como o sistema operacional Linux funciona é utilizando uma máquina virtual para praticar e visualizar melhor.
+
+O que você vai precisar:
+  Requisitos:
+
+ VirtualBox (gratuito) ou outro software de virtualização.
+
+ Imagem ISO do Linux – recomendo o Ubuntu Server (leve e bom para aprender).
+
+ Download Ubuntu Server
+
+ Cerca de 10 GB de espaço em disco e 2 GB de RAM disponíveis.
+
+*Passo a Passo – Criar sua Máquina Virtual com Linux*
+
+ 1. Instalar o VirtualBox
+
+Baixe e instale o VirtualBox
+ de acordo com seu sistema operacional (Windows, macOS ou Linux).
+
+Siga as instruções de instalação padrão.
+
+ 2. Baixar a ISO do Linux
+
+Baixe a ISO do Ubuntu Server, por exemplo:
+
+Arquivo: ubuntu-20.04-live-server-amd64.iso (ou versão mais recente)
+
+Site: https://ubuntu.com/download/server
+
+ 3. Criar a Máquina Virtual
+
+Abra o VirtualBox e siga estes passos:
