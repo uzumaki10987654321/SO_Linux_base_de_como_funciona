@@ -104,3 +104,41 @@ Tipo VDI (VirtualBox Disk Image)
 Alocação dinâmica
 
 Tamanho: 10 GB
+
+ 4. Inserir a ISO para instalação
+
+Selecione sua VM criada > clique em "Configurações"
+
+Vá em Armazenamento > Controladora IDE > Vazio
+
+Clique no ícone de disco > "Escolher um arquivo de disco"
+
+Selecione a ISO que você baixou (ex: ubuntu-20.04-live-server.iso)
+
+ 5. Iniciar a Instalação do Linux
+
+Clique em "Iniciar"
+
+O instalador do Ubuntu Server será carregado.
+
+Siga o processo de instalação:
+
+Escolha o idioma
+
+Configuração de teclado
+
+Instalação básica (você pode aceitar padrões)
+
+Crie um usuário (ex: usuario com senha 1234)
+
+Selecione o disco virtual para instalar o sistema
+
+Não é necessário instalar pacotes extras por enquanto
+
+ 6. Finalizar e Usar
+
+Ao final da instalação, remova a ISO da unidade de disco da VM (senão ela reinicia no instalador de novo).
+
+Reinicie a VM.
+
+Agora você verá o Linux rodando no modo terminal.
