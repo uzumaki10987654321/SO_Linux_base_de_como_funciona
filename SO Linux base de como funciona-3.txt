@@ -1,0 +1,47 @@
+Sistema Operacional Linux: Base de Funcionamento em 3 Partes
+1. Núcleo (Kernel) – O Coração do Linux
+
+O kernel é o núcleo central do sistema operacional.
+
+Ele gerencia diretamente:
+
+Hardware (CPU, memória, discos, etc.)
+
+Processos (programas em execução)
+
+Sistema de arquivos
+
+Drivers de dispositivos
+
+  Função essencial: Ele faz a "ponte" entre o hardware e os softwares. Quando um programa precisa acessar memória, por exemplo, é o kernel que organiza isso.
+
+  Exemplo: Quando você copia um arquivo, o kernel gerencia o acesso ao disco rígido para ler e gravar os dados.
+
+2. Sistema de Arquivos – Onde Tudo Está Organizado
+
+No Linux, tudo é representado como arquivos: programas, dispositivos, configurações, etc.
+
+A estrutura de diretórios começa com o / (raiz), e segue assim:
+/
+├── bin       (programas básicos do sistema)
+├── etc       (arquivos de configuração)
+├── home      (pastas dos usuários)
+├── var       (arquivos variáveis, como logs)
+├── dev       (dispositivos como USB, HD)
+Curiosidade: Até o teclado e o mouse são tratados como arquivos (/dev/input/...).
+
+3. Shell e Camada de Usuário – A Interação com o Sistema
+
+O shell é a interface onde o usuário digita comandos (como o bash).
+
+Ele interpreta o que você digita e envia essas instruções para o kernel.
+
+Além do shell, você pode ter interfaces gráficas como GNOME ou KDE (em distribuições desktop).
+
+  Exemplo de comando:
+
+bash
+
+ls /home
+
+Esse comando lista os arquivos na pasta /home. O shell interpreta, o kernel executa.
