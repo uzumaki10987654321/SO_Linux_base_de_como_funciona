@@ -80,3 +80,27 @@ Site: https://ubuntu.com/download/server
  3. Criar a Máquina Virtual
 
 Abra o VirtualBox e siga estes passos:
+
+Etapa 1: Criar nova VM
+
+Clique em "Novo"
+
+Nome: Linux-Teste (ou como quiser)
+
+Tipo: Linux
+
+Versão: Ubuntu (64-bit)
+
+➤ Etapa 2: Memória RAM
+
+Defina 2048 MB (2 GB) de RAM
+
+➤ Etapa 3: Disco Rígido Virtual
+
+Criar novo disco
+
+Tipo VDI (VirtualBox Disk Image)
+
+Alocação dinâmica
+
+Tamanho: 10 GB
