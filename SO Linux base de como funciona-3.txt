@@ -142,3 +142,12 @@ Ao final da instalação, remova a ISO da unidade de disco da VM (senão ela rei
 Reinicie a VM.
 
 Agora você verá o Linux rodando no modo terminal.
+
+Aqui estão alguns comandos para explorar:
+
+ls                   ///   # Lista os arquivos da pasta atual
+pwd                  ///   # Mostra onde você está (caminho da pasta)
+cd /etc              ///   # Acessa a pasta /etc (configurações do sistema)
+cat /etc/os-release  ///   # Mostra a versão do sistema
+top                  ///   # Monitora o uso da CPU/memória
+
